@@ -1,0 +1,23 @@
+Pillow
+certifi
+# fpdf2
+httpx
+ipykernel
+matplotlib
+nest-asyncio
+nltk
+numpy
+opencv-python
+pandas
+plotly
+python-dotenv
+python-telegram-bot
+requests
+scikit-learn
+seaborn
+spacy
+textblob
+torch
+tqdm
+transformers
+wordcloud
